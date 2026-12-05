@@ -22,3 +22,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Local Maven repository (Jenkins build)
+.mvn-repo/
